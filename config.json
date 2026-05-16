@@ -1,0 +1,15 @@
+{
+  "imagemTopo": "/assets/logo.png",
+  "cores": {
+    "principal": "#ec4899",
+    "secundaria": "#fdf2f8",
+    "alerta": "#f59e0b"
+  },
+  "evento": {
+    "data": "2026-06-20",
+    "nomeAniversariante": "Mariana",
+    "idadeAniversariante": 4,
+    "local": "Buffet Girafas de Gravata - R. Cel. Amazonas Marcondes, 1253",
+    "horario": "15:30"
+  }
+}
